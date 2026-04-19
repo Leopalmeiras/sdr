@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SDR CRM | Leads</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="leads">
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar"></aside>
+
+      <main class="content">
+        <header class="page-header page-header-row">
+          <div>
+            <h1>Leads</h1>
+            <p>Visualize, filtre e gerencie o pipeline de leads.</p>
+          </div>
+          <div class="actions-row">
+            <a class="btn-secondary" href="cadastro.html">Novo lead</a>
+            <button id="exportBtn" class="btn-primary" type="button">Exportar CSV</button>
+          </div>
+        </header>
+
+        <section class="card">
+          <div class="filters-row">
+            <input id="searchInput" type="search" placeholder="Buscar por nome, empresa, contato..." />
+            <select id="statusFilter">
+              <option value="">Todos os status</option>
+            </select>
+            <select id="origemFilter">
+              <option value="">Todas as origens</option>
+            </select>
+          </div>
+
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Nome</th>
+                  <th>Empresa</th>
+                  <th>Origem</th>
+                  <th>Status</th>
+                  <th>Vendedor</th>
+                  <th>Observação</th>
+                  <th>Responsável</th>
+                  <th>Data</th>
+                  <th>Ações</th>
+                </tr>
+              </thead>
+              <tbody id="leadsTbody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

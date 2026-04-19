@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SDR CRM | Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="dashboard">
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar"></aside>
+
+      <main class="content">
+        <header class="page-header">
+          <h1>Dashboard</h1>
+          <p>Visão geral de performance do time de SDR.</p>
+        </header>
+
+        <section class="kpi-grid" id="kpiGrid"></section>
+
+        <section class="charts-grid">
+          <article class="card">
+            <h2>Leads por Status</h2>
+            <div id="statusChart" class="bar-chart"></div>
+          </article>
+          <article class="card">
+            <h2>Leads por Origem</h2>
+            <div id="origemChart" class="bar-chart"></div>
+          </article>
+          <article class="card full-width">
+            <h2>Leads por Vendedor</h2>
+            <div id="vendedorList" class="stats-list"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
